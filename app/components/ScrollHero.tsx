@@ -227,7 +227,7 @@ const ScrollHero: React.FC = () => {
       <header className="hero-scroll">
         <div className="relative w-full mx-auto px-0"> {/* Remove any padding here */}
           <div className="flex flex-col items-start">
-            <div className="w-full mb-6 md:mb-0 z-10 pl-10 md:pl-12 lg:pl-[10rem] mt-[-40vh] md:mt-[-5vh]">
+            <div className="w-full mb-6 md:mb-0 pl-10 md:pl-12 lg:pl-[10rem] mt-0 md:mt-[-5vh]">
               <h2 className="text-6xl md:text-[6.8rem] -left-10 font-extrabold leading-tight">
                 WIN MONEY
                 <br />
@@ -251,7 +251,7 @@ const ScrollHero: React.FC = () => {
       </header>
 
       {/* Words scrolling section */}
-      <main className="scroll-content-main -mt-[64vh] md:mt-0">
+      <main className="scroll-content-main -mt-[32vh] md:mt-0">
         <section className="content fluid">
           <h2 className="your-heading text-white font-bold">
             <span aria-hidden="true">YOUR&nbsp;</span>
